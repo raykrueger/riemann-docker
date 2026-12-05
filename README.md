@@ -1,6 +1,9 @@
 # riemann-docker
 
-Reimann in a container
+Riemann in a container.
+
+Ships Riemann 0.3.12 on an Eclipse Temurin 21 (JRE) base image, and runs as a
+non-root user.
 
 ## Building
 
@@ -11,6 +14,10 @@ or without `make`:
 
     git clone https://github.com/raykrueger/riemann-docker.git
     docker build -t raykrueger/riemann .
+
+The Riemann version defaults to 0.3.12 and can be overridden at build time:
+
+    docker build --build-arg RIEMANN_VERSION=0.3.13 -t raykrueger/riemann .
 
 ## Running Local
 
@@ -23,7 +30,7 @@ Or without `make`:
 ## Configuration
 
 The configuration can be overwritten by mounting a new config file at
-`/usr/local/etc/riemann/riemann.conf`.
+`/usr/local/etc/riemann/riemann.config`.
 
 For example...
 
