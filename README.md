@@ -92,3 +92,9 @@ Issues and pull requests are welcome at
 [raykrueger/riemann-docker](https://github.com/raykrueger/riemann-docker).
 To test changes locally, `make build` then `make run`, and confirm all three
 servers come online in the log.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The bundled Riemann distribution is licensed by
+its authors under the
+[Eclipse Public License 1.0](https://github.com/riemann/riemann/blob/master/LICENSE).

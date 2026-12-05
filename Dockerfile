@@ -6,6 +6,7 @@ ENV RIEMANN_VERSION=${RIEMANN_VERSION}
 LABEL org.opencontainers.image.title="riemann" \
       org.opencontainers.image.description="Riemann ${RIEMANN_VERSION} event processor" \
       org.opencontainers.image.source="https://github.com/raykrueger/riemann-docker" \
+      org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.authors="Ray Krueger"
 
 RUN apt-get update \
